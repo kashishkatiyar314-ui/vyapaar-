@@ -14,6 +14,9 @@ button { font: inherit; }
 .brand { color: white; text-decoration: none; font-size: 21px; font-weight: 800; letter-spacing: -.6px; }
 .brand > span:last-child { color: #62d6b5; }
 .brand-icon { display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: 8px; border-radius: 10px; background: #1d806f; }
+.top-nav { display: flex; align-items: center; gap: 22px; }
+.top-nav a { color: #d6e8e5; text-decoration: none; font-size: 12px; font-weight: 700; }
+.top-nav a:hover { color: #fff; }
 .prototype-tag { color: #b9d8d2; font-size: 10px; letter-spacing: 1.3px; font-weight: 700; }
 .layout { width: min(1120px, 88%); margin: 42px auto 24px; }
 .welcome { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 28px; }
