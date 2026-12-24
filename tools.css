@@ -1,0 +1,13 @@
+.back-link { color: #d6e8e5; text-decoration: none; font-size: 13px; font-weight: 600; }
+.back-link:hover { color: #fff; }
+.tools-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.tool-card h2 { margin: 0 0 20px; color: #102a43; font-size: 20px; }
+.tool-card label { display: block; margin: 14px 0 7px; color: #52657d; font-size: 12px; font-weight: 700; }
+.tool-card input, .tool-card select { width: 100%; min-height: 43px; padding: 10px 12px; border: 1px solid #dce5ee; border-radius: 9px; background: #fff; color: #172b4d; font: inherit; outline: none; }
+.tool-card input:focus, .tool-card select:focus { border-color: #16836e; box-shadow: 0 0 0 3px #16836e1a; }
+.result-box { display: grid; gap: 12px; margin-top: 20px; padding: 16px; border-radius: 12px; background: #f0f8f5; }
+.result-box div { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.result-box span { color: #547064; font-size: 12px; }
+.result-box b { color: #126b5a; font-size: 17px; }
+.hint { margin: 13px 0 0; color: #8795a5; font-size: 11px; line-height: 1.5; }
+@media (max-width: 700px) { .tools-grid { grid-template-columns: 1fr; } }
