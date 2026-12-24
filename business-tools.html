@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102a43">
+  <title>Business Tools | VyapaarAI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tools.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-icon">V</span> Vyapaar<span>AI</span></a>
+    <a class="back-link" href="index.html">← Dashboard</a>
+  </header>
+  <main class="layout">
+    <section class="welcome">
+      <div><p class="eyebrow">PRACTICAL BUSINESS UTILITIES</p><h1>Business calculators</h1><p class="muted">Quick estimates to support everyday decisions.</p></div>
+    </section>
+    <section class="tools-grid">
+      <article class="panel tool-card">
+        <p class="eyebrow">TAX ESTIMATE</p><h2>GST calculator</h2>
+        <label for="base-amount">Amount before GST (₹)</label>
+        <input id="base-amount" type="number" min="0" step="0.01" placeholder="e.g. 1000">
+        <label for="gst-rate">GST rate</label>
+        <select id="gst-rate"><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option></select>
+        <div class="result-box" aria-live="polite"><div><span>GST amount</span><b id="gst-amount">₹0.00</b></div><div><span>Total including GST</span><b id="gst-total">₹0.00</b></div></div>
+        <p class="hint">Estimate only. Confirm the applicable tax rate for your product or service.</p>
+      </article>
+      <article class="panel tool-card">
+        <p class="eyebrow">PRICING ESTIMATE</p><h2>Profit margin calculator</h2>
+        <label for="cost-price">Cost price (₹)</label><input id="cost-price" type="number" min="0" step="0.01" placeholder="e.g. 650">
+        <label for="selling-price">Selling price (₹)</label><input id="selling-price" type="number" min="0" step="0.01" placeholder="e.g. 900">
+        <div class="result-box" aria-live="polite"><div><span>Profit / loss</span><b id="profit-value">₹0.00</b></div><div><span>Margin</span><b id="margin-value">0.0%</b></div></div>
+        <p class="hint">Margin is calculated as profit divided by selling price.</p>
+      </article>
+    </section>
+    <footer>VyapaarAI · Calculators provide estimates and do not replace professional tax advice.</footer>
+  </main>
+  <script src="tools.js"></script>
+</body>
+</html>
